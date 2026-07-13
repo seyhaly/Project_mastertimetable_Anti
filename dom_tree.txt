@@ -1,0 +1,112 @@
+<div id="app-layout" class="">
+  <div id="sb-backdrop" class="">
+  </div>
+  <div id="" class="sb-top">
+  </div>
+  <div id="" class="sb-ay-box">
+  </div>
+  <div id="app-content" class="">
+    <div id="loading-state" class="">
+      <div id="" class="spinner">
+      </div>
+    </div>
+    <div id="view-timetable" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="" class="mwrap">
+      </div>
+    </div>
+    <div id="view-lecturers" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="lect-cards" class="cgrid">
+      </div>
+    </div>
+    <div id="view-classes" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="cls-cards" class="cgrid">
+      </div>
+    </div>
+    <div id="view-subjects" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="subj-cards" class="cgrid">
+      </div>
+    </div>
+    <div id="view-levels" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="lvl-cards" class="cgrid">
+      </div>
+    </div>
+    <div id="view-freeslots" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="free-active-pool-info" class="">
+        <div id="" class="">
+          <div id="" class="">
+          </div>
+          <div id="free-active-pool-chips" class="">
+          </div>
+        </div>
+      </div>
+      <div id="free-no-lect-hint" class="">
+      </div>
+      <div id="" class="mwrap">
+      </div>
+    </div>
+    <div id="view-substitution" class="">
+      <div id="" class="vhead">
+      </div>
+      <div id="" class="card">
+        <div id="" class="cb">
+          <div id="sub-active-lecturer-info" class="">
+          </div>
+          <div id="" class="">
+          </div>
+        </div>
+      </div>
+      <div id="sub-results-container" class="">
+        <div id="" class="mwrap">
+        </div>
+      </div>
+      <div id="sub-empty-state" class="empty-state">
+      </div>
+    </div>
+    <div id="view-timeline" class="">
+      <div id="" class="vhead">
+        <div id="" class="">
+          <div id="" class="view-toggle">
+          </div>
+        </div>
+      </div>
+      <div id="timeline-list-view" class="">
+        <div id="tl-list-container" class="">
+        </div>
+      </div>
+      <div id="timeline-calendar-view" class="">
+        <div id="" class="cal-hdr">
+        </div>
+        <div id="" class="cal-grid">
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="" class="cal-dow">
+          </div>
+          <div id="cal-days" class="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

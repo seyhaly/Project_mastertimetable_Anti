@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { background: #111; color: #fff; margin: 0; padding: 20px; }
+    #view-timeline { display:flex; flex-direction:column; height: 600px; background: #333; padding: 20px;}
+    .vhead { display:flex; margin-bottom:14px; flex-wrap:wrap; gap:10px; }
+    .tl-btn { padding: 8px 16px; background: #444; color: #fff; border: 1px solid #555; cursor: pointer; }
+    .tl-btn.active { background: #007bff; }
+    #calendar-controls { display:flex; align-items:center; gap:10px; }
+  </style>
+</head>
+<body>
+
+  <div id="view-timeline">
+      <div class="vhead">
+        <div class="view-toggle" style="margin-right:auto;">
+          <button id="btn-feat-calendar" class="tl-btn active" onclick="switchTimelineFeature('calendar')">&#128197; Calendar</button>
+          <button id="btn-feat-academic" class="tl-btn" onclick="switchTimelineFeature('academic')">&#128200; Academic Timeline</button>
+        </div>
+        <div id="calendar-controls">
+           <!-- controls -->
+        </div>
+      </div>
+
+      <div id="feature-calendar" style="display:flex; flex:1; min-height:0; width:100%; background: #555;">
+        Calendar
+      </div>
+      
+      <div id="feature-academic" style="display:none; flex:1; min-height:0; width:100%; overflow:hidden; border:1px solid #777; border-radius:8px; background:#fff;">
+          <div id="gantt-sidebar" style="width:300px; border-right:1px solid #777; background:#eee; display:flex; flex-direction:column; flex-shrink:0;">
+            <div style="padding:12px; font-weight:700; border-bottom:1px solid #777; background:#fff; height:45px; display:flex; align-items:center;">Programme List</div>
+            <div id="gantt-labels" style="flex:1; overflow-y:hidden; overflow-x:hidden; color:#000;"></div>
+          </div>
+          <div id="gantt-main" style="flex:1; position:relative; overflow:auto; display:flex; flex-direction:column;">
+            <div id="gantt-header" style="display:flex; position:sticky; top:0; background:#fff; z-index:10; border-bottom:1px solid #777; height:45px; flex-shrink:0;"></div>
+            <div id="gantt-body" style="position:relative; flex:1;"></div>
+            <div id="gantt-today-line" style="position:absolute; top:45px; bottom:0; width:2px; background:red; z-index:5; display:none; pointer-events:none;"></div>
+          </div>
+      </div>
+  </div>
+
+  <script>
+    var _academicTimelineData = [];
+    var _filters = {
+      year: {size:0, has:function(){}},
+      prog: {size:0, has:function(){}},
+      sem: {size:0, has:function(){}},
+      fac: {size:0, has:function(){}}
+    };
+    var _view = 'timeline';
+
+    function switchTimelineFeature(feature) {
+      document.getElementById('btn-feat-calendar').classList.toggle('active', feature==='calendar');
+      document.getElementById('btn-feat-academic').classList.toggle('active', feature==='academic');
+      
+      document.getElementById('feature-calendar').style.display = (feature==='calendar' ? 'flex' : 'none');
+      document.getElementById('feature-academic').style.display = (feature==='academic' ? 'flex' : 'none');
+      document.getElementById('calendar-controls').style.display = (feature==='calendar' ? 'flex' : 'none');
+      
+      if(feature === 'academic' && _view === 'timeline') {
+        renderAcademicTimeline();
+      }
+    }
+  </script>
+</body>
+</html>
+}
+
+function filteredAcademicTimeline() {
+  var base = [];
+  if (typeof _academicTimelineData !== 'undefined' && _academicTimelineData.length) {
+    base = _academicTimelineData.filter(function(r){
+      var pass = true;
+      if(_filters.year.size>0 && !_filters.year.has(r.academicYear)) pass=false;
+      if(_filters.prog.size>0 && !_filters.prog.has(r.programme)) pass=false;
+      if(_filters.sem.size>0 && !_filters.sem.has(r.semester)) pass=false;
+      if(_filters.fac.size>0 && !_filters.fac.has(r.faculty)) pass=false;
+      return pass;
+    });
+  }
+  return base;
+}
+
+function renderAcademicTimeline() {
+  var data = filteredAcademicTimeline();
+  var sidebarHtml = '';
+  var bodyHtml = '';
+  var headerHtml = '';
+
+  var labelsDiv = document.getElementById('gantt-labels');
+  var headerDiv = document.getElementById('gantt-header');
+  var bodyDiv = document.getElementById('gantt-body');
+  var todayLine = document.getElementById('gantt-today-line');
+  
+  if(!data.length) {
+     var totalRaw = (typeof _academicTimelineData !== 'undefined') ? _academicTimelineData.length : -1;
+     var msg;
+     if(totalRaw === 0) {
+       msg = '<div style="padding:30px; text-align:center; color:var(--g600);">' +
+             '<div style="font-size:2rem; margin-bottom:12px;">&#128203;</div>' +
+             '<strong style="display:block; margin-bottom:8px; color:var(--g800);">No data found in AcademicTimeline sheet</strong>' +
+             '<p style="font-size:0.85rem;">The sheet was found but it appears to be empty.<br>Please add at least one row of data to your <strong>AcademicTimeline</strong> tab in Google Sheets.</p>' +
+             '</div>';
+     } else if(totalRaw === -1) {
+       msg = '<div style="padding:30px; text-align:center; color:var(--g600);">' +
+             '<div style="font-size:2rem; margin-bottom:12px;">&#9888;&#65039;</div>' +
+             '<strong style="display:block; margin-bottom:8px; color:var(--g800);">Sheet not found</strong>' +
+             '<p style="font-size:0.85rem;">The <strong>AcademicTimeline</strong> tab does not exist in your Google Sheet.<br>Please create it and add your data.</p>' +
+             '</div>';
+     } else {
+       msg = '<div style="padding:30px; text-align:center; color:var(--g600);">' +
+             '<div style="font-size:2rem; margin-bottom:12px;">&#128269;</div>' +
+             '<strong style="display:block; margin-bottom:8px; color:var(--g800);">No programmes match your current filters</strong>' +
+             '<p style="font-size:0.85rem;">Found ' + totalRaw + ' row(s) in the sheet. Try resetting your sidebar filters.</p>' +
+             '</div>';
+     }
+     labelsDiv.innerHTML = msg;
+     headerDiv.innerHTML = '';
+     bodyDiv.innerHTML = '';
+     todayLine.style.display = 'none';
+     return;
+  }
+  
+  data.sort(function(a,b) {
+     var cmp = String(a.academicYear).localeCompare(String(b.academicYear));
+     if(cmp!==0) return cmp;
+     cmp = String(a.programme).localeCompare(String(b.programme));
+     if(cmp!==0) return cmp;
+     cmp = String(a.semester).localeCompare(String(b.semester));
+     if(cmp!==0) return cmp;
+     return String(a.intake).localeCompare(String(b.intake));
+  });
+
+  var minDate = null;
+  var maxDate = null;
+  
+  var parsedRows = [];
+  data.forEach(function(r) {
+     var sdStr = String(r.startDate).replace(/-/g, '/');
+     if(sdStr.indexOf('T') !== -1) sdStr = sdStr.split('T')[0].replace(/-/g, '/');
+     var sDate = new Date(sdStr);
+     if(isNaN(sDate.getTime())) return; 
+
+     var seq = String(r.timelineSequence).split(',').map(function(s){return s.trim();}).filter(function(s){return s.length>0;});
+     if(seq.length===0) return;
+     
+     var totalWeeks = seq.length;
+     var eDate = new Date(sDate.getTime());
+     eDate.setDate(eDate.getDate() + (totalWeeks * 7));
+     
+     if(minDate === null || sDate < minDate) minDate = new Date(sDate.getTime());
+     if(maxDate === null || eDate > maxDate) maxDate = new Date(eDate.getTime());
+     
+     parsedRows.push({
+       row: r,
+       sDate: sDate,
+       eDate: eDate,
+       seq: seq
+     });
+  });
+
+  if(!parsedRows.length) {
+     labelsDiv.innerHTML = '<div style="padding:15px; color:var(--g600);">No valid timeline sequences found.</div>';
+     headerDiv.innerHTML = '';
+     bodyDiv.innerHTML = '';
+     todayLine.style.display = 'none';
+     return;
+  }
+
+  minDate.setDate(1);
+  maxDate.setMonth(maxDate.getMonth() + 1);
+  maxDate.setDate(0);
+
+  var totalDays = Math.round((maxDate - minDate) / (1000 * 60 * 60 * 24)) + 1;
+  var colWidth = 10; 
+  var totalWidth = totalDays * colWidth;
+
+  var curD = new Date(minDate.getTime());
+  var months = [];
+  while(curD <= maxDate) {
+    var m = curD.getMonth();
+    var y = curD.getFullYear();
+    var daysInM = new Date(y, m + 1, 0).getDate();
+    var mWidth = daysInM * colWidth;
+    months.push('<div style="width:' + mWidth + 'px; border-right:1px solid var(--g200); padding:4px 8px; font-weight:700; color:var(--g800); flex-shrink:0;">' + curD.toLocaleString('en-us',{month:'long',year:'numeric'}) + '</div>');
+    curD.setMonth(curD.getMonth() + 1);
+  }
+  headerHtml = months.join('');
+
+  var ROW_HEIGHT = 45;
+
+  parsedRows.forEach(function(pr, i) {
+    var title = [pr.row.academicYear, pr.row.programme, pr.row.semester, pr.row.intake].filter(Boolean).join(' | ');
+    var twText = pr.row.teachingWeeks ? (' &bull; ' + pr.row.teachingWeeks + ' Wks') : '';
+    sidebarHtml += '<div style="height:' + ROW_HEIGHT + 'px; border-bottom:1px solid var(--g200); padding:4px 12px; display:flex; flex-direction:column; justify-content:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:0.85rem;" title="' + title + '">' +
+      '<strong>' + pr.row.programme + ' ' + pr.row.semester + '</strong>' +
+      '<span style="color:var(--g500); font-size:0.75rem;">' + pr.row.intake + twText + '</span>' +
+    '</div>';
+
+    var offsetDays = Math.round((pr.sDate - minDate) / (1000 * 60 * 60 * 24));
+    var offsetPx = offsetDays * colWidth;
+    
+    var blocksHtml = '';
+    var currentOffset = offsetPx;
+    var currentPhase = null;
+    var phaseLength = 0;
+    var blockStartPx = currentOffset;
+
+    function renderPhaseBlock() {
+       if(!currentPhase || phaseLength === 0) return;
+       var bWidth = phaseLength * 7 * colWidth;
+       var bg = 'var(--t5)'; 
+       var col = '#fff';
+       var lbl = currentPhase;
+       
+       var cp = currentPhase.toUpperCase();
+       if(cp.indexOf('W')===0) { bg = 'var(--t2)'; lbl = currentPhase; }
+       if(cp === 'GW') { bg = '#f59e0b'; lbl = 'Grading'; }
+       if(cp === 'AR') { bg = '#8b5cf6'; lbl = 'Assessment'; }
+       if(cp === 'RC') { bg = '#ef4444'; lbl = 'Remedial'; }
+       if(cp === 'F') { bg = '#dc2626'; lbl = 'Finals'; }
+       if(cp === 'EW') { bg = '#10b981'; lbl = 'Extra Wk'; }
+       if(cp === 'BREAK' || cp === 'OFF') { bg = 'transparent'; col = 'var(--g500)'; lbl = ''; }
+       
+       if(cp !== 'BREAK' && cp !== 'OFF') {
+         blocksHtml += '<div style="position:absolute; left:' + blockStartPx + 'px; width:' + bWidth + 'px; height:24px; top:' + ((ROW_HEIGHT-24)/2) + 'px; background:' + bg + '; color:' + col + '; border-radius:4px; display:flex; align-items:center; justify-content:center; font-size:0.75rem; font-weight:700; overflow:hidden; white-space:nowrap; box-shadow:0 1px 2px rgba(0,0,0,0.1); border:1px solid rgba(0,0,0,0.1);">' + lbl + '</div>';
+       }
+    }
+
+    pr.seq.forEach(function(phase) {
+       if (currentPhase === phase) {
+          phaseLength++;
+<script>
+  window.onload = function() {
+    switchTimelineFeature('academic');
+  };
+</script>

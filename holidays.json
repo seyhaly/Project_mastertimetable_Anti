@@ -1,0 +1,443 @@
+[
+  {
+    "isHoliday": true,
+    "title": "🎉 New Year's Day",
+    "dateFrom": "2025/01/01",
+    "dateTo": "2025/01/01",
+    "description": "ទិវាបុណ្យចូលឆ្នាំសកល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Victory over Genocide Day",
+    "dateFrom": "2025/01/07",
+    "dateTo": "2025/01/07",
+    "description": "ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 International Women's Day",
+    "dateFrom": "2025/03/08",
+    "dateTo": "2025/03/08",
+    "description": "ទិវានារីអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2025/04/14",
+    "dateTo": "2025/04/14",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2025/04/15",
+    "dateTo": "2025/04/15",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2025/04/16",
+    "dateTo": "2025/04/16",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Labour Day",
+    "dateFrom": "2025/05/01",
+    "dateTo": "2025/05/01",
+    "description": "ទិវាពលកម្មអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 King Sihamoni's Birthday",
+    "dateFrom": "2025/05/14",
+    "dateTo": "2025/05/14",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណា នរោត្តម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Royal Ploughing Ceremony",
+    "dateFrom": "2025/05/15",
+    "dateTo": "2025/05/15",
+    "description": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Queen Mother's Birthday",
+    "dateFrom": "2025/06/18",
+    "dateTo": "2025/06/18",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2025/09/21",
+    "dateTo": "2025/09/21",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2025/09/22",
+    "dateTo": "2025/09/22",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2025/09/23",
+    "dateTo": "2025/09/23",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Constitution Day",
+    "dateFrom": "2025/09/24",
+    "dateTo": "2025/09/24",
+    "description": "ទិវាប្រកាសរដ្ឋធម្មនុញ្ញ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Commemoration Day of the King's Father",
+    "dateFrom": "2025/10/15",
+    "dateTo": "2025/10/15",
+    "description": "ព្រះរាជពិធីគោរពព្រះវិញ្ញាណក្ខន្ធព្រះករុណាព្រះបាទសម្ដេចព្រះ នរោត្ដម សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Coronation Day of King Sihamoni",
+    "dateFrom": "2025/10/29",
+    "dateTo": "2025/10/29",
+    "description": "ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិរបស់ព្រះករុណាព្រះបាទសម្ដេចព្រះបរមនាថ នរោត្ដម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2025/11/04",
+    "dateTo": "2025/11/04",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2025/11/05",
+    "dateTo": "2025/11/05",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2025/11/06",
+    "dateTo": "2025/11/06",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 National Independence Day",
+    "dateFrom": "2025/11/09",
+    "dateTo": "2025/11/09",
+    "description": "ទិវាបុណ្យឯករាជ្យជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Cambodia Peace Day",
+    "dateFrom": "2025/12/29",
+    "dateTo": "2025/12/29",
+    "description": "ទិវាសន្តិភាពនៅកម្ពុជា"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 New Year's Day",
+    "dateFrom": "2026/01/01",
+    "dateTo": "2026/01/01",
+    "description": "ទិវាបុណ្យចូលឆ្នាំសកល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Victory over Genocide Day",
+    "dateFrom": "2026/01/07",
+    "dateTo": "2026/01/07",
+    "description": "ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 International Women's Day",
+    "dateFrom": "2026/03/08",
+    "dateTo": "2026/03/08",
+    "description": "ទិវានារីអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2026/04/14",
+    "dateTo": "2026/04/14",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2026/04/15",
+    "dateTo": "2026/04/15",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2026/04/16",
+    "dateTo": "2026/04/16",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Labour Day",
+    "dateFrom": "2026/05/01",
+    "dateTo": "2026/05/01",
+    "description": "ទិវាពលកម្មអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Royal Ploughing Ceremony",
+    "dateFrom": "2026/05/05",
+    "dateTo": "2026/05/05",
+    "description": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 King Sihamoni's Birthday",
+    "dateFrom": "2026/05/14",
+    "dateTo": "2026/05/14",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណា នរោត្តម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Queen Mother's Birthday",
+    "dateFrom": "2026/06/18",
+    "dateTo": "2026/06/18",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Constitution Day",
+    "dateFrom": "2026/09/24",
+    "dateTo": "2026/09/24",
+    "description": "ទិវាប្រកាសរដ្ឋធម្មនុញ្ញ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2026/10/10",
+    "dateTo": "2026/10/10",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2026/10/11",
+    "dateTo": "2026/10/11",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2026/10/12",
+    "dateTo": "2026/10/12",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Commemoration Day of the King's Father",
+    "dateFrom": "2026/10/15",
+    "dateTo": "2026/10/15",
+    "description": "ព្រះរាជពិធីគោរពព្រះវិញ្ញាណក្ខន្ធព្រះករុណាព្រះបាទសម្ដេចព្រះ នរោត្ដម សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Coronation Day of King Sihamoni",
+    "dateFrom": "2026/10/29",
+    "dateTo": "2026/10/29",
+    "description": "ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិរបស់ព្រះករុណាព្រះបាទសម្ដេចព្រះបរមនាថ នរោត្ដម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 National Independence Day",
+    "dateFrom": "2026/11/09",
+    "dateTo": "2026/11/09",
+    "description": "ទិវាបុណ្យឯករាជ្យជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2026/11/23",
+    "dateTo": "2026/11/23",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2026/11/24",
+    "dateTo": "2026/11/24",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2026/11/25",
+    "dateTo": "2026/11/25",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Cambodia Peace Day",
+    "dateFrom": "2026/12/29",
+    "dateTo": "2026/12/29",
+    "description": "ទិវាសន្តិភាពនៅកម្ពុជា"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 New Year's Day",
+    "dateFrom": "2027/01/01",
+    "dateTo": "2027/01/01",
+    "description": "ទិវាបុណ្យចូលឆ្នាំសកល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Victory over Genocide Day",
+    "dateFrom": "2027/01/07",
+    "dateTo": "2027/01/07",
+    "description": "ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 International Women's Day",
+    "dateFrom": "2027/03/08",
+    "dateTo": "2027/03/08",
+    "description": "ទិវានារីអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2027/04/14",
+    "dateTo": "2027/04/14",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2027/04/15",
+    "dateTo": "2027/04/15",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Khmer New Year",
+    "dateFrom": "2027/04/16",
+    "dateTo": "2027/04/16",
+    "description": "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Labour Day",
+    "dateFrom": "2027/05/01",
+    "dateTo": "2027/05/01",
+    "description": "ទិវាពលកម្មអន្តរជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 King Sihamoni's Birthday",
+    "dateFrom": "2027/05/14",
+    "dateTo": "2027/05/14",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណា នរោត្តម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Royal Ploughing Ceremony",
+    "dateFrom": "2027/05/24",
+    "dateTo": "2027/05/24",
+    "description": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Queen Mother's Birthday",
+    "dateFrom": "2027/06/18",
+    "dateTo": "2027/06/18",
+    "description": "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Constitution Day",
+    "dateFrom": "2027/09/24",
+    "dateTo": "2027/09/24",
+    "description": "ទិវាប្រកាសរដ្ឋធម្មនុញ្ញ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2027/09/29",
+    "dateTo": "2027/09/29",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2027/09/30",
+    "dateTo": "2027/09/30",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Pchum Ben",
+    "dateFrom": "2027/10/01",
+    "dateTo": "2027/10/01",
+    "description": "ពិធីបុណ្យភ្ផុំបិណ្ឌ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Commemoration Day of the King's Father",
+    "dateFrom": "2027/10/15",
+    "dateTo": "2027/10/15",
+    "description": "ព្រះរាជពិធីគោរពព្រះវិញ្ញាណក្ខន្ធព្រះករុណាព្រះបាទសម្ដេចព្រះ នរោត្ដម សីហនុ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Coronation Day of King Sihamoni",
+    "dateFrom": "2027/10/29",
+    "dateTo": "2027/10/29",
+    "description": "ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិរបស់ព្រះករុណាព្រះបាទសម្ដេចព្រះបរមនាថ នរោត្ដម សីហមុនី"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 National Independence Day",
+    "dateFrom": "2027/11/09",
+    "dateTo": "2027/11/09",
+    "description": "ទិវាបុណ្យឯករាជ្យជាតិ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2027/11/12",
+    "dateTo": "2027/11/12",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2027/11/13",
+    "dateTo": "2027/11/13",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Water Festival",
+    "dateFrom": "2027/11/14",
+    "dateTo": "2027/11/14",
+    "description": "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ"
+  },
+  {
+    "isHoliday": true,
+    "title": "🎉 Cambodia Peace Day",
+    "dateFrom": "2027/12/29",
+    "dateTo": "2027/12/29",
+    "description": "ទិវាសន្តិភាពនៅកម្ពុជា"
+  }
+]
